@@ -6,6 +6,7 @@
 * Павленко Ярослав – QA Enginee (Відповідають за тестування продукту для виявлення помилок і недоліків)
 
 # [Вступ](https://github.com/Stock3/PetShop/wiki/1.-%D0%92%D1%81%D1%82%D1%83%D0%BF)
+# [Вимоги та Функціональність](https://github.com/Stock3/PetShop/wiki/2.-%D0%92%D0%B8%D0%BC%D0%BE%D0%B3%D0%B8-%D1%82%D0%B0-%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%96%D1%81%D1%82%D1%8C)
 
 
 
